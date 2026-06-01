@@ -1,0 +1,26 @@
+# MediaPipeUnity specific
+/Assets/MediaPipeUnityPlugin/
+**/MediaPipeUnityPlugin/
+
+# Native libraries and large binaries (common in this package)
+/Assets/**/Plugins/
+/Assets/**/Runtime/Plugin/
+/Assets/**/*.dll
+/Assets/**/*.so
+/Assets/**/*.aar
+/Assets/**/*.framework/
+/Assets/**/mediapipe_*.*
+/Assets/**/*.tflite
+/Assets/**/*.pb
+
+# General Unity + large asset ignores
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/Logs/
+/Assets/Asset Store/
+
+# Optional: If you don't need the examples
+/Assets/MediaPipeUnityPlugin/Samples/
